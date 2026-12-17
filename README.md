@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:0ea5e9&height=190&section=header&text=Muhibbullah%20Shajid&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Data%20%26%20Lead%20Generation%20Background&descSize=17&descAlignY=58" alt="header" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=640&lines=I+turn+data+hustle+into+code+%F0%9F%9A%80;MERN+Stack+%7C+Next.js+%7C+TypeScript;Building+real-world+projects+every+day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=640&lines=Turning+data+hustle+into+code+%F0%9F%9A%80;MERN+Stack+%7C+Next.js+%7C+TypeScript;Building+real-world+projects+every+day" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,7 +20,7 @@
 
 ---
 
-## 👋 আমার সম্পর্কে | About Me
+## 👋 About Me
 
 ```js
 const muhibbullah = {
@@ -29,11 +29,11 @@ const muhibbullah = {
   background: ["B2B Lead Generation", "Data Research", "Data Entry", "Web Scraping"],
   currentlyLearning: ["TypeScript", "Next.js", "Authentication with BetterAuth"],
   lookingFor: ["Open-source collaboration", "Help with scalable full stack apps"],
-  funFact: "আমি data আর lead generation থেকে web development-এ এসেছি, তাই data ভালোভাবে handle করে এমন app বানাতে ভালোবাসি 📊",
+  funFact: "I came into web development from a data and lead generation background, so I love building apps that handle data well 📊",
 };
 ```
 
-> 💡 **My edge:** বছরের পর বছর data নিয়ে কাজ করার অভিজ্ঞতা আমাকে এমন developer বানিয়েছে যে শুধু UI না, data flow, structure আর accuracy নিয়েও ভাবে।
+> 💡 **My edge:** Years of working with data taught me to think beyond the UI, about data flow, structure and accuracy too.
 
 <br/>
 
@@ -87,7 +87,7 @@ const muhibbullah = {
 <td width="50%" valign="top">
 
 ### 💈 [GlamSlot](https://github.com/MuhibSajid/glamslot-client)
-Full stack booking application।
+A full stack booking application.
 
 `Next.js` `TypeScript` `Node.js` `Express` `MongoDB`
 
@@ -97,7 +97,7 @@ Full stack booking application।
 <td width="50%" valign="top">
 
 ### 📊 [MuhibDataHub](https://github.com/MuhibSajid/muhibdatahub)
-আমার data ও lead generation service-এর জন্য তৈরি ওয়েবসাইট।
+The website for my data and lead generation services.
 
 `TypeScript` `Next.js`
 
@@ -109,7 +109,7 @@ Full stack booking application।
 <td width="50%" valign="top">
 
 ### 📚 [BookVibe](https://github.com/MuhibSajid/BookVibe)
-Book-focused web application।
+A book-focused web application.
 
 `TypeScript`
 
@@ -117,7 +117,7 @@ Book-focused web application।
 <td width="50%" valign="top">
 
 ### 🧑‍💻 [DevStack](https://github.com/MuhibSajid/DevStack)
-Developer-focused project।
+A developer-focused project.
 
 `TypeScript`
 
@@ -137,10 +137,10 @@ Developer-focused project।
 
 | Status | Goal |
 |:------:|------|
-| 🔭 | MERN stack দিয়ে real-world project বানানো |
-| 🌱 | TypeScript, Next.js ও BetterAuth শেখা |
-| 🤝 | Open-source project-এ collaborate করা |
-| 🏗️ | Scalable full stack app architecture শেখা |
+| 🔭 | Building real-world projects with the MERN stack |
+| 🌱 | Learning TypeScript, Next.js and BetterAuth |
+| 🤝 | Collaborating on open-source projects |
+| 🏗️ | Learning to architect scalable full stack apps |
 
 <br/>
 
@@ -161,7 +161,7 @@ Developer-focused project।
 
 ## 🤝 Let's Connect
 
-যদি আপনি **web development**, **data ও lead generation**, **open-source** বা কোনো নতুন tech idea নিয়ে কথা বলতে চান, নির্দ্বিধায় যোগাযোগ করুন।
+Feel free to reach out if you'd like to talk about **web development**, **data and lead generation**, **open-source projects**, or interesting tech ideas.
 
 <div align="center">
 
