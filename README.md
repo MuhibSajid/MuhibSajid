@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:0ea5e9&height=190&section=header&text=Muhibbullah%20Shajid&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Data%20%26%20Lead%20Generation%20Background&descSize=17&descAlignY=58" alt="header" width="100%"/>
+<img src="./Banner.png" alt="Muhibbullah Shajid - Full Stack Web Developer" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=640&lines=Turning+data+hustle+into+code+%F0%9F%9A%80;MERN+Stack+%7C+Next.js+%7C+TypeScript;Building+real-world+projects+every+day" alt="Typing SVG" />
@@ -172,5 +172,3 @@ Feel free to reach out if you'd like to talk about **web development**, **data a
 <img src="https://komarev.com/ghpvc/?username=MuhibSajid&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f766e&height=110&section=footer" width="100%"/>
