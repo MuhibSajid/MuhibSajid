@@ -8,10 +8,16 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-muhibdatahub.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhibdatahub.com)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhibservices@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-USERNAME)
-[![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/YOUR-FACEBOOK-USERNAME)
+[![Website](https://img.shields.io/badge/Website-muhibdatahub.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.muhibdatahub.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhibbullahshajid@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhibsajid/)
+[![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/muhib.shajid/)
+
+<!--
+PORTFOLIO BADGE (এখন লুকানো আছে)
+সাইট রেডি হলে এই কমেন্টের শুরুর ও শেষের চিহ্ন মুছে দিন এবং YOUR-PORTFOLIO-URL এর জায়গায় আসল লিংক বসান:
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_My_Work-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-PORTFOLIO-URL)
+-->
 
 </div>
 
@@ -47,18 +53,64 @@ const muhibbullah = {
 
 </div>
 
-<details>
-<summary>📈 <b>Data & Lead Generation toolkit</b> (click to expand)</summary>
-<br/>
+### 📈 Data & Lead Generation Toolkit
 
-![Apollo.io](https://img.shields.io/badge/Apollo.io-000000?style=flat-square)
-![Sales Navigator](https://img.shields.io/badge/Sales_Navigator-0A66C2?style=flat-square)
-![Hunter.io](https://img.shields.io/badge/Hunter.io-FF5C00?style=flat-square)
-![Outscraper](https://img.shields.io/badge/Outscraper-6C47FF?style=flat-square)
-![Smartlead](https://img.shields.io/badge/Smartlead-111111?style=flat-square)
-![Instantly](https://img.shields.io/badge/Instantly-2563EB?style=flat-square)
+<div align="center">
 
-</details>
+<table>
+  <tr>
+    <th>Category</th>
+    <th>Tool</th>
+    <th>What I use it for</th>
+  </tr>
+  <tr>
+    <td rowspan="2">🎯 <b>Prospecting</b></td>
+    <td><img src="https://img.shields.io/badge/Apollo.io-000000?style=flat-square" /></td>
+    <td>B2B contact discovery</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/Sales_Navigator-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></td>
+    <td>Decision-maker targeting</td>
+  </tr>
+  <tr>
+    <td>🗺️ <b>Scraping</b></td>
+    <td><img src="https://img.shields.io/badge/Outscraper-6C47FF?style=flat-square" /></td>
+    <td>Google Maps data extraction</td>
+  </tr>
+  <tr>
+    <td rowspan="4">📧 <b>Email</b></td>
+    <td><img src="https://img.shields.io/badge/Hunter.io-FF5C00?style=flat-square" /></td>
+    <td>Email finding and verification</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/Tomba.io-2563EB?style=flat-square" /></td>
+    <td>Email finder and verifier</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/Snov.io-0EA5E9?style=flat-square" /></td>
+    <td>Email lookup</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/Mailmeteor-F59E0B?style=flat-square&logo=gmail&logoColor=white" /></td>
+    <td>Gmail bulk email campaigns</td>
+  </tr>
+  <tr>
+    <td rowspan="2">📑 <b>Data</b></td>
+    <td><img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" /></td>
+    <td>Data management and delivery</td>
+  </tr>
+  <tr>
+    <td><img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" /></td>
+    <td>Advanced data structuring</td>
+  </tr>
+</table>
+
+</div>
+
+**📦 What I deliver:**
+`Web Scraping` · `Google Maps Scraping` · `B2B Company Research` · `LinkedIn Lead Gen` · `Skip Tracing Data Entry`
+
+> 🔒 All tools run on paid professional accounts. I follow GDPR and CAN-SPAM guidance and can sign an NDA.
 
 ---
 
@@ -80,7 +132,8 @@ const muhibbullah = {
       </p>
       <a href="https://glamslot-client.vercel.app">🌐 Live</a> ·
       <a href="https://github.com/MuhibSajid/glamslot-client">🖥️ Client</a> ·
-      <a href="https://github.com/MuhibSajid/glamslot-server">⚙️ Server</a>
+      <a href="https://github.com/MuhibSajid/glamslot-server">⚙️ Server</a> ·
+      <a href="https://glamslot-server.vercel.app">🔌 Live API</a>
     </td>
   </tr>
   <tr>
@@ -113,6 +166,34 @@ const muhibbullah = {
       </p>
       <a href="https://bazar-dor-chi-gilt.vercel.app">🌐 Live</a> ·
       <a href="https://github.com/MuhibSajid/Bazar-Dor">📦 Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>📊 MuhibDataHub</h3>
+      <p>The website for my data and lead generation services: showcasing what I do, with WhatsApp analytics integrated.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/shadcn%2Fui-000?style=flat-square&logo=shadcnui" />
+        <img src="https://img.shields.io/badge/Resend-000?style=flat-square&logo=resend&logoColor=white" />
+      </p>
+      <a href="https://www.muhibdatahub.com">🌐 Live</a> ·
+      <a href="https://github.com/MuhibSajid/muhibdatahub">📦 Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🧑‍💻 DevStack</h3>
+      <p>A React + TypeScript web app that lets developers build their own custom tech stack by exploring and adding technologies to their stack.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white" />
+      </p>
+      <a href="https://github.com/MuhibSajid/DevStack">📦 Repo</a>
     </td>
   </tr>
 </table>
@@ -174,7 +255,7 @@ Feel free to reach out if you'd like to talk about **web development**, **data a
 
 <div align="center">
 
-[![Email me](https://img.shields.io/badge/muhibservices%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhibservices@gmail.com)
+[![Email me](https://img.shields.io/badge/muhibbullahshajid%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhibbullahshajid@gmail.com)
 
 <br/><br/>
 
