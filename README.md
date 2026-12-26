@@ -202,20 +202,6 @@ const muhibbullah = {
       <a href="https://github.com/MuhibSajid/muhibdatahub">📦 Repo</a>
     </td>
   </tr>
-  <tr>
-    <td valign="top">
-      <h3>🧑‍💻 DevStack</h3>
-      <p>A React + TypeScript web app that lets developers build their own custom tech stack by exploring and adding technologies to their stack.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white" />
-      </p>
-      <a href="https://github.com/MuhibSajid/DevStack">📦 Repo</a>
-    </td>
-  </tr>
 </table>
 
 <div align="center">
