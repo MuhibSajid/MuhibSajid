@@ -117,6 +117,26 @@ const muhibbullah = {
 ## 🚀 Featured Projects
 
 <table>
+    <tr>
+    <td valign="top">
+      <h3>♻️ LoopNest</h3>
+      <p><i>Collect. Sort. Reloop.</i> A smart waste collection and recycling platform. Customers request pickups and pay online, operators collect and record waste weights, and admins manage requests, operators, areas and recycling centers. Includes role-based dashboards, charts, an AI chat assistant and light/dark mode.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/shadcn%2Fui-000?style=flat-square&logo=shadcnui" />
+        <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/BetterAuth-000?style=flat-square" />
+        <img src="https://img.shields.io/badge/SSLCommerz_(Sandbox)-0057A8?style=flat-square" />
+      </p>
+      <a href="https://loopnest-client.vercel.app">🌐 Live</a> ·
+      <a href="https://github.com/MuhibSajid/loopnest-client">🖥️ Client</a> ·
+      <a href="https://github.com/MuhibSajid/loopnest-server">⚙️ Server</a> ·
+      <a href="https://loopnest-server.vercel.app">🔌 Live API</a>
+    </td>
+  </tr>
   <tr>
     <td valign="top">
       <h3>💇 GlamSlot</h3>
